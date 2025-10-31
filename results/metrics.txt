@@ -1,0 +1,4 @@
+Precision: 0.90
+Recall: 0.953
+mAP50: 0.963
+mAP50-95: 0.751
